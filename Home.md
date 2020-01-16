@@ -1,20 +1,20 @@
-![](https://github.com/AnyImageProject/AnyImageProject.github.io/raw/master/Resources/TitleMap@2x.png)
+![](https://raw.githubusercontent.com/AnyImageProject/AnyImageKit/master/Resources/TitleMap%402x.png)
 
 `AnyImageKit` 是一个选取与编辑图片的工具套件，使用 Swift 编写。
 
 ## 开始使用
 
-- [功能概览](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
-  - [功能](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E5%8A%9F%E8%83%BD)
+- [使用说明](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+  - [功能概览](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E5%8A%9F%E8%83%BD%E6%A6%82%E8%A7%88)
   - [使用方式](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)
   - [使用要求](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E4%BD%BF%E7%94%A8%E8%A6%81%E6%B1%82)
 - [安装说明](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
   - [CocoaPods](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#cocoapods)
   - [Carthage](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#carthage)
-- [Picker]()
-- [Editor]()
-  - [Photo]()
-  - [Video]()
+- [Picker](https://github.com/AnyImageProject/AnyImageKit/wiki/Picker%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+- [Editor](https://github.com/AnyImageProject/AnyImageKit/wiki/Editor%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+  - [Photo](https://github.com/AnyImageProject/AnyImageKit/wiki/Editor%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#photo)
+  - [Video](https://github.com/AnyImageProject/AnyImageKit/wiki/Editor%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#video)
 
 
 
