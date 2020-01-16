@@ -1,4 +1,4 @@
-### 开始使用
+## 开始使用
 
 - [使用说明](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
   - [功能概览](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E5%8A%9F%E8%83%BD%E6%A6%82%E8%A7%88)
@@ -12,9 +12,8 @@
   - [Photo](https://github.com/AnyImageProject/AnyImageKit/wiki/Editor%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#photo)
   - [Video](https://github.com/AnyImageProject/AnyImageKit/wiki/Editor%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#video)
 
-### 交流
+## 交流
 
 - [Issue](https://github.com/AnyImageProject/AnyImageKit/issues)
-
 - [Pull Request](https://github.com/AnyImageProject/AnyImageKit/pulls)
 
