@@ -4,14 +4,17 @@
 
 ## 开始使用
 
-- [使用说明](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+- [功能概览](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
   - [功能](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E5%8A%9F%E8%83%BD)
   - [使用方式](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E4%BD%BF%E7%94%A8%E6%96%B9%E5%BC%8F)
   - [使用要求](https://github.com/AnyImageProject/AnyImageKit/wiki/%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E#%E4%BD%BF%E7%94%A8%E8%A6%81%E6%B1%82)
-
 - [安装说明](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E)
   - [CocoaPods](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#cocoapods)
   - [Carthage](https://github.com/AnyImageProject/AnyImageKit/wiki/%E5%AE%89%E8%A3%85%E8%AF%B4%E6%98%8E#carthage)
+- [Picker]()
+- [Editor]()
+  - [Photo]()
+  - [Video]()
 
 
 
