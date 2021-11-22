@@ -1,6 +1,7 @@
 本节我们将会详细介绍 `Editor` 中每个配置项的作用，以及一些公开方法。
 
 
+
 ## 调用/回调说明
 
 `ImageEditorController` 有两组初始化方法，分别对应图片编辑器和视频编辑器。
@@ -9,7 +10,6 @@
 
 ```swift
 let controller = ImageEditorController(photo: image, options: .init(), delegate: self)
-controller.modalPresentationStyle = .fullScreen
 present(controller, animated: true, completion: nil)
 ```
 
@@ -17,7 +17,6 @@ present(controller, animated: true, completion: nil)
 
 ```swift
 let controller = ImageEditorController(video: fileURL, placeholderImage: nil, options: .init(), delegate: self)
-controller.modalPresentationStyle = .fullScreen
 present(controller, animated: true, completion: nil)
 ```
 
@@ -202,6 +201,8 @@ struct EditorTextColor: Equatable {
     let color: UIColor
     /// 辅色
     let subColor: UIColor
+    /// 在非高亮的样式下，阴影的样式
+    let shadow: Shadow?
 }
 ```
 
@@ -209,6 +210,24 @@ struct EditorTextColor: Equatable {
 
 - 非高亮：无背景色，文本颜色使用 `color`。
 - 高亮：背景色使用 `color`，文本颜色使用 `subColor`。
+
+
+
+### TextFont (UIFont)
+
+设置输入文本时的字体，默认为 `.systemFont(ofSize: 32, weight: .bold)`。
+
+
+
+### IsTextSelected (Bool)
+
+设置输入文本时默认的样式，默认为 `true`。
+
+
+
+### CalculateTextLastLineMask (Bool)
+
+计算输入文本时最后一行的宽度，用于是否展示遮罩，默认为 `true`。
 
 
 
@@ -224,6 +243,29 @@ enum EditorCropOption: Equatable {
     case custom(w: UInt, h: UInt)
 }
 ```
+
+
+
+### RotationDirection (EditorRotationDirection)
+
+`rotationDirection` 是旋转功能的旋转方向，默认为 `.turnLeft`
+
+```swift
+enum EditorRotationDirection: Equatable {
+    /// 关闭旋转
+    case turnOff
+    /// 向左旋转
+    case turnLeft
+    /// 向右旋转
+    case turnRight
+}
+```
+
+当打开旋转功能时，`cropOptions` 自定义的裁剪尺寸要求成对出现。
+
+比如之前设置 `cropOptions = [3:4, 9:16]`，之后需要增加 4:3, 16:9 这两种情况。
+
+因为当用户指定裁剪比例为 3:4 时，旋转之后比例会变成 4:3，所以要求自定义的裁剪尺寸要成对出现。
 
 
 
